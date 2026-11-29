@@ -9,6 +9,6 @@ Profile: [Poojavenkatapuram](https://leetcode.com/u/Poojavenkatapuram/)
 | Difficulty | Solved |
 |------------|--------|
 | Easy       | 12 |
-| Medium     | 15 |
+| Medium     | 16 |
 | Hard       | 1 |
-| **Total**  | **28** |
+| **Total**  | **29** |
